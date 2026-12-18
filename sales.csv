@@ -1,0 +1,11 @@
+id_pedido;data;id_cliente;categoria;cidade;quantidade;preco_unitario;status
+1001;2026-01-05;C01;Eletrônicos;Belo Horizonte;2;450,00;concluido
+1002;2026-01-12;C02;Livros;São João del-Rei;3;65,00;concluido
+1003;2026-01-20;C03;Casa;São Tiago;1;220,00;cancelado
+1004;2026-02-03;C01;Eletrônicos;Belo Horizonte;1;1200,00;concluido
+1005;2026-02-14;C04;Roupas;Juiz de Fora;4;89,90;concluido
+1006;2026-02-22;C05;Livros;Divinópolis;2;55,00;concluido
+1007;2026-03-01;C02;Casa;São João del-Rei;1;340,00;concluido
+1008;2026-03-10;C06;Roupas;Barbacena;2;150,00;concluido
+1009;2026-03-18;C07;Eletrônicos;São Tiago;1;850,00;concluido
+1010;2026-03-25;C03;Livros;São Tiago;5;45,00;cancelado
