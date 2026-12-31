@@ -23,11 +23,16 @@ A regra principal do projeto é simples: **o Python calcula todas as métricas e
 
 1. Clone o repositório:
    ```bash
-   git clone [https://github.com/RicardoFai/data-pilot-vendas.git](https://github.com/RicardoFai/data-pilot-vendas.git)
-   cd data-pilot-vendas
+  git clone https://github.com/RicardoFai/data-pilot-vendas.git
+cd data-pilot-vendas
+'''
 
 <img width="1077" height="632" alt="Captura de tela 2026-12-18 175704" src="https://github.com/user-attachments/assets/765ce8f2-6001-4cdb-9b86-5aedd2edc319" />
 <img width="1086" height="638" alt="Captura de tela 2026-12-18 175751" src="https://github.com/user-attachments/assets/31dd217a-4a2a-4e90-8bac-8637b26fc7d1" />
 <img width="1038" height="626" alt="Captura de tela 2026-12-18 175807" src="https://github.com/user-attachments/assets/d34e3bda-f2a0-47b7-8cf4-ccfee9d83ff9" />
 <img width="1064" height="634" alt="Captura de tela 2026-12-18 180548" src="https://github.com/user-attachments/assets/f1aba92e-3e29-47fd-9a2c-e0d0dddd3bfd" />
 
+## 🔮 Próximos Passos
+- [ ] Publicar o painel online (ex.: Streamlit Community Cloud)
+- [ ] Adicionar upload dinâmico de novos arquivos CSV pela própria interface
+- [ ] Criar testes automatizados para `data_processing.py` e `metrics.py`
