@@ -1,5 +1,7 @@
 # ✈️ Data Pilot — Análise Inteligente de Dados com IA
 
+🚀 **Demo ao vivo:** [Acesse o Data Pilot online](https://htufotgsgcdvtmz2opnavo.streamlit.app)
+
 Aplicação em Python com **Streamlit** desenvolvida para o desafio da DIO (*Data Pilot - Análise Inteligente de Dados com Agentes de IA*). O projeto combina um painel interativo de vendas com um agente de IA via **OpenRouter** usando *Function Calling*.
 
 A regra principal do projeto é simples: **o Python calcula todas as métricas e a IA apenas interpreta e explica**, garantindo respostas precisas sem inventar números.
